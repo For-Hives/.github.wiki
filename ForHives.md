@@ -1,9 +1,9 @@
 > [!success] Nos Projets en prod 
 > 
-> [~ForMenu](https://formenu.fr/)
-> [~My Makeup](https://my-makeup.fr/)
-> [~Artriste](https://artriste.cc/)
-> [~ForHives](https://forhives.fr/)
+> - [~ForMenu](https://formenu.fr/)
+> - [~My Makeup](https://my-makeup.fr/)
+> - [~Artriste](https://artriste.cc/)
+> - [~ForHives](https://forhives.fr/)
 > 
 > - [~Portefolio](https://andy-cinquin.fr/)
 > - [~Second Brain](https://second-brain.andy-cinquin.fr/)
